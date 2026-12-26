@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Diagnostic Biomarker Validation Toolkit"
+abstract: >-
+  Honest validation of diagnostic biomarker and risk-score models:
+  discrimination reported alongside operating-point performance, calibration,
+  decision-curve net benefit, prevalence-adjusted predictive values, and
+  bootstrap uncertainty.
+authors:
+  - family-names: "Saadaldin"
+    given-names: "Moaaz M."
+    orcid: "https://orcid.org/0000-0002-0491-661X"
+version: "0.1.0"
+date-released: "2026-12-26"
+license: MIT
+repository-code: "https://github.com/MoaazYousif/diagnostic-biomarker-validation-toolkit"
+keywords:
+  - biomarker validation
+  - diagnostic accuracy
+  - calibration
+  - decision curve analysis
